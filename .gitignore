@@ -1,0 +1,22 @@
+# Локальная БД и служебные файлы
+/data/*
+!/data/.gitkeep
+*.db
+*.sqlite
+
+# Продакшен-конфиг с паролями (создайте из example)
+config.production.php
+
+# Загруженные файлы сотрудников
+/uploads/*
+!/uploads/.gitkeep
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Установщик после деплоя
+install.php
