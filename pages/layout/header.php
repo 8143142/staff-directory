@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title><?= htmlspecialchars($title ?? APP_NAME) ?></title>
-    <link rel="stylesheet" href="<?= APP_URL ?>/assets/css/style.css?v=21">
+    <link rel="stylesheet" href="<?= APP_URL ?>/assets/css/style.css?v=22">
 </head>
 <body<?= Auth::check() && Auth::isReadOnly() ? ' class="viewer-mode"' : '' ?>>
 <?php if (Auth::check()): ?>
